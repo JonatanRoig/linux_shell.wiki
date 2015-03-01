@@ -8,3 +8,5 @@ fork()  creates  a new process by duplicating the calling process.  The
 
        *  The  child's  parent  process ID is the same as the parent's process
           ID.
+
+More about fork in [Stackoverflow fork()] (http://stackoverflow.com/questions/1653340/differences-between-exec-and-fork)
