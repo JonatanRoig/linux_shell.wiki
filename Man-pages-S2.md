@@ -1,17 +1,29 @@
-	make
 Utilidad para automatizar el proceso de
 compilación/linkaje de un programa o grupo
-de programas
+de programas	
 
-	gcc
+    make
+
+__________
+
 Compilador de C de GNU
 
-	sprint
+    gcc
+
+__________
 Conversión de formato almacenándola en un
 búffer
 
-	atoi
+    sprint
+
+__________
 Convierte un string a un número entero
 
-	indent
+     atoi
+
+__________
 Indentación de ficheros fuente
+
+    indent
+
+__________
