@@ -1,4 +1,3 @@
-## Linux "man pages" ##
 
     getpid 
 Retorna el PID del proceso que la ejecuta
